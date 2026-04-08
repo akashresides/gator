@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go build:*)",
+      "Bash(goose:*)",
+      "Bash(script:*)",
+      "Bash(sqlc generate:*)",
+      "Bash(go run . reset)",
+      "Bash(go run:*)"
+    ]
+  }
+}
